@@ -2,9 +2,9 @@
 
 ## Prerequisites
 You need at least (for windows features):
-+xmonad
++ xmonad
 Then, if you want graphical menu :
-+xmobar
-+trayer
++ xmobar
++ trayer
 Optional :
 + Audacious (Blurscope plugin is changing colors too, then you can enable it !)
